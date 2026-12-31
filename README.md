@@ -314,7 +314,71 @@ The differences between the models remain significant after the ``Holm correctio
 
 Fold scores are not fully independent, so these ``p-values`` should be read with care.
 
+---
 
+## Conclusion
+
+<p align="center">
+  <i>From sensor readings to smarter agricultural decisions.</i>
+</p>
+
+<table>
+  <tr>
+    <td width="42%" valign="middle">
+      <a href="https://commons.wikimedia.org/wiki/File:Seidenstricker_Farms-Reservoir-Irrigation-Precision_Land_leveled_fields_(20190625-NRCS-LSC-0041).jpg">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Seidenstricker_Farms-Reservoir-Irrigation-Precision_Land_leveled_fields_(20190625-NRCS-LSC-0041).jpg?width=1000" width="100%" alt="Precision agriculture field">
+      </a>
+    </td>
+    <td width="58%" valign="middle">
+      <h3>01  Understanding the Field</h3>
+      Every agricultural field has a story hidden in its environmental conditions.
+      <br><br>
+      Using 15,000 sensor observations, we explored five agricultural conditions and investigated how environmental measurements relate to field health.
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<table>
+  <tr>
+    <td width="58%" valign="middle">
+      <h3>02  Turning Data into Intelligence</h3>
+      We transformed raw sensor readings into meaningful predictions through data preparation, feature selection, model optimisation, and robust validation.
+      <br><br>
+      By comparing Naive Bayes and XGBoost, we explored different approaches to understanding and predicting environmental conditions.
+    </td>
+    <td width="42%" valign="middle">
+      <a href="https://commons.wikimedia.org/wiki/File:Precision_Farming_in_Minnesota_-_Natural_Colour.jpg">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Precision_Farming_in_Minnesota_-_Natural_Colour.jpg?width=1000" width="100%" alt="Aerial view of precision farming">
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<table>
+  <tr>
+    <td width="42%" valign="middle">
+      <a href="https://commons.wikimedia.org/wiki/File:USDA_Irrigation_2011.jpg">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/USDA_Irrigation_2011.jpg?width=1000" width="100%" alt="Agricultural irrigation">
+      </a>
+    </td>
+    <td width="58%" valign="middle">
+      <h3>03  Beyond the Numbers</h3>
+      <h2>99.2% Macro-F1</h2>
+      XGBoost achieved the strongest overall performance on the final test set.
+      <br><br>
+      More importantly, this project taught us to question assumptions, investigate data relationships, and evaluate models beyond their scores.
+      <br><br>
+      <b>Better data understanding leads to better predictions.</b>
+    </td>
+  </tr>
+</table>
+
+
+---
 ## Folder Structure
 
 ```
