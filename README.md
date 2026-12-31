@@ -318,23 +318,25 @@ Fold scores are not fully independent, so these ``p-values`` should be read with
 ## Folder Structure
 
 ```
-├── README.md
-├── requirements.txt
+├── README.md                               # Project overview and findings
+├── Documentation/                          # Project instructions and documentation
 ├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── splits/
+│   ├── raw/                                # Original dataset
+│   ├── processed/                          # Cleaned and prepared data
+│   └── splits/                             # Development, test and CV split files
 ├── notebooks/
-│   ├── 01_Data_Inspection_EDA.ipynb
-│   ├── 02_Data_Preparation.ipynb
-│   ├── 03_Naive_Bayes_Optimisation.ipynb
-│   ├── 04_XGBoost_Robustness.ipynb
-│   └── 05_final_test_evaluation.ipynb
+│   ├── 01_Data_Inspection_EDA.ipynb        # Data exploration and analysis
+│   ├── 02_Data_Preparation.ipynb           # Cleaning and data preparation
+│   ├── 03_Naive_Bayes_Optimisation.ipynb   # Naive Bayes experiments
+│   ├── 04_XGBoost_Robustness.ipynb         # XGBoost robustness experiments
+│   └── 05_final_test_evaluation.ipynb      # Final model evaluation and comparison
 ├── models/
+│   ├── naive_bayes/                        # Optimised Naive Bayes models
+│   └── xgboost/                            # Trained XGBoost model
 └── results/
-    ├── figures/
-    ├── tables/
-    └── final_evaluation/
+    ├── figures/                            # Generated visualisations
+    ├── tables/                             # Experimental results and comparisons
+    └── final_evaluation/                   # Final test metrics and predictions
 ```
 
 ---
