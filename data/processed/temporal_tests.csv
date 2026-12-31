@@ -1,0 +1,4 @@
+variable,adf_p,kpss_p,ljung_box_p
+air_temperature_c,9.744225444756585e-30,0.1,0.0
+relative_humidity_pct,2.873183583179593e-29,0.1,0.0
+soil_moisture_pct,0.0,0.1,0.39694816900886326

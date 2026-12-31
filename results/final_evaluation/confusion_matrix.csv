@@ -1,0 +1,6 @@
+Actual,Adverse,Dry_Stress,Heat_Stress,High_Humidity,Optimal
+Adverse,677,0,0,2,1
+Dry_Stress,0,731,0,0,1
+Heat_Stress,2,0,122,0,0
+High_Humidity,3,0,0,215,0
+Optimal,10,0,0,0,1236

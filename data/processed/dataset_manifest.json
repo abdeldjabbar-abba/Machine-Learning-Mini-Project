@@ -1,0 +1,32 @@
+{
+  "version": "v1",
+  "rows": 15000,
+  "features": [
+    "crop_type",
+    "growth_stage",
+    "air_temperature_c",
+    "relative_humidity_pct",
+    "soil_temperature_c",
+    "soil_moisture_pct",
+    "soil_ph",
+    "soil_ec_ds_m",
+    "nitrogen_mg_kg",
+    "phosphorus_mg_kg",
+    "potassium_mg_kg",
+    "atmospheric_pressure_hpa",
+    "solar_radiation_w_m2",
+    "light_intensity_lux",
+    "wind_speed_m_s",
+    "wind_direction_deg",
+    "rainfall_mm",
+    "leaf_wetness_pct",
+    "co2_ppm",
+    "evapotranspiration_mm",
+    "battery_level_pct",
+    "signal_strength_dbm",
+    "sensor_status"
+  ],
+  "target": "environmental_condition",
+  "timestamp_frequency": "30min",
+  "script": "02_Data_Preparation.ipynb"
+}

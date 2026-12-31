@@ -1,0 +1,373 @@
+strategy,model,fold,metric,value,split,binome_id,random_state
+stratified,Dummy,0,f1_macro,0.1199063231850117,validation,B11-12,42
+stratified,Dummy,1,f1_macro,0.1199063231850117,validation,B11-12,42
+stratified,Dummy,2,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,3,f1_macro,0.1201405152224824,validation,B11-12,42
+stratified,Dummy,4,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,5,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,6,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,7,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,8,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,9,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,10,f1_macro,0.1199063231850117,validation,B11-12,42
+stratified,Dummy,11,f1_macro,0.1199063231850117,validation,B11-12,42
+stratified,Dummy,12,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,13,f1_macro,0.1201405152224824,validation,B11-12,42
+stratified,Dummy,14,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,15,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,16,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,17,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,18,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,19,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,20,f1_macro,0.1199063231850117,validation,B11-12,42
+stratified,Dummy,21,f1_macro,0.1199063231850117,validation,B11-12,42
+stratified,Dummy,22,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,23,f1_macro,0.1201405152224824,validation,B11-12,42
+stratified,Dummy,24,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,25,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,26,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,27,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,28,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Dummy,29,f1_macro,0.1199765670767428,validation,B11-12,42
+stratified,Gaussian NB,0,f1_macro,0.7589768926736157,validation,B11-12,42
+stratified,Gaussian NB,1,f1_macro,0.7711865595951729,validation,B11-12,42
+stratified,Gaussian NB,2,f1_macro,0.7670017312766404,validation,B11-12,42
+stratified,Gaussian NB,3,f1_macro,0.7938121860345284,validation,B11-12,42
+stratified,Gaussian NB,4,f1_macro,0.7886200453271706,validation,B11-12,42
+stratified,Gaussian NB,5,f1_macro,0.7762942139101215,validation,B11-12,42
+stratified,Gaussian NB,6,f1_macro,0.7866077415617193,validation,B11-12,42
+stratified,Gaussian NB,7,f1_macro,0.7766190913867005,validation,B11-12,42
+stratified,Gaussian NB,8,f1_macro,0.7892535508776877,validation,B11-12,42
+stratified,Gaussian NB,9,f1_macro,0.7779653119157313,validation,B11-12,42
+stratified,Gaussian NB,10,f1_macro,0.8107084618438251,validation,B11-12,42
+stratified,Gaussian NB,11,f1_macro,0.7787867864700966,validation,B11-12,42
+stratified,Gaussian NB,12,f1_macro,0.7781434035940964,validation,B11-12,42
+stratified,Gaussian NB,13,f1_macro,0.7535770621843213,validation,B11-12,42
+stratified,Gaussian NB,14,f1_macro,0.7750979069747018,validation,B11-12,42
+stratified,Gaussian NB,15,f1_macro,0.774805394270879,validation,B11-12,42
+stratified,Gaussian NB,16,f1_macro,0.7703430575063824,validation,B11-12,42
+stratified,Gaussian NB,17,f1_macro,0.7842751375100034,validation,B11-12,42
+stratified,Gaussian NB,18,f1_macro,0.788783858075559,validation,B11-12,42
+stratified,Gaussian NB,19,f1_macro,0.7600776985947615,validation,B11-12,42
+stratified,Gaussian NB,20,f1_macro,0.7626608899104232,validation,B11-12,42
+stratified,Gaussian NB,21,f1_macro,0.7828707367122313,validation,B11-12,42
+stratified,Gaussian NB,22,f1_macro,0.7830783417024515,validation,B11-12,42
+stratified,Gaussian NB,23,f1_macro,0.779606881208187,validation,B11-12,42
+stratified,Gaussian NB,24,f1_macro,0.7773855062058328,validation,B11-12,42
+stratified,Gaussian NB,25,f1_macro,0.7894829241906054,validation,B11-12,42
+stratified,Gaussian NB,26,f1_macro,0.7443121155513303,validation,B11-12,42
+stratified,Gaussian NB,27,f1_macro,0.782860942700701,validation,B11-12,42
+stratified,Gaussian NB,28,f1_macro,0.7918052302423781,validation,B11-12,42
+stratified,Gaussian NB,29,f1_macro,0.7815318070751811,validation,B11-12,42
+stratified,Bernoulli NB,0,f1_macro,0.327120550325232,validation,B11-12,42
+stratified,Bernoulli NB,1,f1_macro,0.3281250056877589,validation,B11-12,42
+stratified,Bernoulli NB,2,f1_macro,0.3064426696773707,validation,B11-12,42
+stratified,Bernoulli NB,3,f1_macro,0.3192073965824663,validation,B11-12,42
+stratified,Bernoulli NB,4,f1_macro,0.3165650758948454,validation,B11-12,42
+stratified,Bernoulli NB,5,f1_macro,0.3344816994094365,validation,B11-12,42
+stratified,Bernoulli NB,6,f1_macro,0.3389807343456323,validation,B11-12,42
+stratified,Bernoulli NB,7,f1_macro,0.3156621226269175,validation,B11-12,42
+stratified,Bernoulli NB,8,f1_macro,0.3031049605793766,validation,B11-12,42
+stratified,Bernoulli NB,9,f1_macro,0.3456639963078838,validation,B11-12,42
+stratified,Bernoulli NB,10,f1_macro,0.3308888688671897,validation,B11-12,42
+stratified,Bernoulli NB,11,f1_macro,0.2936189018876901,validation,B11-12,42
+stratified,Bernoulli NB,12,f1_macro,0.3033198956379828,validation,B11-12,42
+stratified,Bernoulli NB,13,f1_macro,0.3374343175336138,validation,B11-12,42
+stratified,Bernoulli NB,14,f1_macro,0.2911317232506947,validation,B11-12,42
+stratified,Bernoulli NB,15,f1_macro,0.3324269100911224,validation,B11-12,42
+stratified,Bernoulli NB,16,f1_macro,0.350247485242411,validation,B11-12,42
+stratified,Bernoulli NB,17,f1_macro,0.3155771563837447,validation,B11-12,42
+stratified,Bernoulli NB,18,f1_macro,0.3292892189232039,validation,B11-12,42
+stratified,Bernoulli NB,19,f1_macro,0.3385042242771139,validation,B11-12,42
+stratified,Bernoulli NB,20,f1_macro,0.3517448703885041,validation,B11-12,42
+stratified,Bernoulli NB,21,f1_macro,0.304262861840373,validation,B11-12,42
+stratified,Bernoulli NB,22,f1_macro,0.3055621331900268,validation,B11-12,42
+stratified,Bernoulli NB,23,f1_macro,0.3204875252412021,validation,B11-12,42
+stratified,Bernoulli NB,24,f1_macro,0.3266809146530282,validation,B11-12,42
+stratified,Bernoulli NB,25,f1_macro,0.3278511464920832,validation,B11-12,42
+stratified,Bernoulli NB,26,f1_macro,0.3422012054599593,validation,B11-12,42
+stratified,Bernoulli NB,27,f1_macro,0.3318959431108618,validation,B11-12,42
+stratified,Bernoulli NB,28,f1_macro,0.3319576265763553,validation,B11-12,42
+stratified,Bernoulli NB,29,f1_macro,0.2995210137667705,validation,B11-12,42
+temporal,Dummy,0,f1_macro,0.1173465768002837,validation,B11-12,42
+temporal,Dummy,1,f1_macro,0.1215932914046121,validation,B11-12,42
+temporal,Dummy,2,f1_macro,0.1194366197183098,validation,B11-12,42
+temporal,Dummy,3,f1_macro,0.1217877094972067,validation,B11-12,42
+temporal,Dummy,4,f1_macro,0.1182461103253182,validation,B11-12,42
+temporal,Gaussian NB,0,f1_macro,0.7693784019350102,validation,B11-12,42
+temporal,Gaussian NB,1,f1_macro,0.7820185970400464,validation,B11-12,42
+temporal,Gaussian NB,2,f1_macro,0.7567321979932904,validation,B11-12,42
+temporal,Gaussian NB,3,f1_macro,0.7813399712647469,validation,B11-12,42
+temporal,Gaussian NB,4,f1_macro,0.784415743848579,validation,B11-12,42
+temporal,Bernoulli NB,0,f1_macro,0.1433153023968908,validation,B11-12,42
+temporal,Bernoulli NB,1,f1_macro,0.2455216844788306,validation,B11-12,42
+temporal,Bernoulli NB,2,f1_macro,0.2670250148952237,validation,B11-12,42
+temporal,Bernoulli NB,3,f1_macro,0.277295071683097,validation,B11-12,42
+temporal,Bernoulli NB,4,f1_macro,0.3326734938441316,validation,B11-12,42
+spatial_sensor,Dummy,0,f1_macro,0.1201285422144317,validation,B11-12,42
+spatial_sensor,Dummy,1,f1_macro,0.122344747533372,validation,B11-12,42
+spatial_sensor,Dummy,2,f1_macro,0.1180986123413049,validation,B11-12,42
+spatial_sensor,Dummy,3,f1_macro,0.117744316504281,validation,B11-12,42
+spatial_sensor,Dummy,4,f1_macro,0.1215160349854227,validation,B11-12,42
+spatial_sensor,Gaussian NB,0,f1_macro,0.7797919240614822,validation,B11-12,42
+spatial_sensor,Gaussian NB,1,f1_macro,0.769811127337477,validation,B11-12,42
+spatial_sensor,Gaussian NB,2,f1_macro,0.7670641185290155,validation,B11-12,42
+spatial_sensor,Gaussian NB,3,f1_macro,0.771587449382896,validation,B11-12,42
+spatial_sensor,Gaussian NB,4,f1_macro,0.7954302160804249,validation,B11-12,42
+spatial_sensor,Bernoulli NB,0,f1_macro,0.303786122130147,validation,B11-12,42
+spatial_sensor,Bernoulli NB,1,f1_macro,0.2996757125415816,validation,B11-12,42
+spatial_sensor,Bernoulli NB,2,f1_macro,0.3185477904950747,validation,B11-12,42
+spatial_sensor,Bernoulli NB,3,f1_macro,0.3191670118117563,validation,B11-12,42
+spatial_sensor,Bernoulli NB,4,f1_macro,0.31496455995122,validation,B11-12,42
+spatial_zone,Dummy,0,f1_macro,0.1173197047132311,validation,B11-12,42
+spatial_zone,Dummy,1,f1_macro,0.1204176334106728,validation,B11-12,42
+spatial_zone,Dummy,2,f1_macro,0.1183564883239728,validation,B11-12,42
+spatial_zone,Dummy,3,f1_macro,0.121436984687868,validation,B11-12,42
+spatial_zone,Dummy,4,f1_macro,0.122503008423586,validation,B11-12,42
+spatial_zone,Gaussian NB,0,f1_macro,0.7834061619302046,validation,B11-12,42
+spatial_zone,Gaussian NB,1,f1_macro,0.7952466392443622,validation,B11-12,42
+spatial_zone,Gaussian NB,2,f1_macro,0.7693198370202193,validation,B11-12,42
+spatial_zone,Gaussian NB,3,f1_macro,0.7640523873500202,validation,B11-12,42
+spatial_zone,Gaussian NB,4,f1_macro,0.7726354540623147,validation,B11-12,42
+spatial_zone,Bernoulli NB,0,f1_macro,0.3076610046736363,validation,B11-12,42
+spatial_zone,Bernoulli NB,1,f1_macro,0.3270403675630302,validation,B11-12,42
+spatial_zone,Bernoulli NB,2,f1_macro,0.3001578994500241,validation,B11-12,42
+spatial_zone,Bernoulli NB,3,f1_macro,0.310048912122616,validation,B11-12,42
+spatial_zone,Bernoulli NB,4,f1_macro,0.3047167101707153,validation,B11-12,42
+stratified,XGBoost,0,f1_macro,0.9920281494153976,validation,B11-12,42
+stratified,XGBoost,1,f1_macro,0.9902342993998544,validation,B11-12,42
+stratified,XGBoost,2,f1_macro,0.9821351666775364,validation,B11-12,42
+stratified,XGBoost,3,f1_macro,0.9963826165150024,validation,B11-12,42
+stratified,XGBoost,4,f1_macro,0.9931827250606712,validation,B11-12,42
+stratified,XGBoost,5,f1_macro,0.9928129833479146,validation,B11-12,42
+stratified,XGBoost,6,f1_macro,0.9898075312298976,validation,B11-12,42
+stratified,XGBoost,7,f1_macro,0.996786466077034,validation,B11-12,42
+stratified,XGBoost,8,f1_macro,0.9873078712870766,validation,B11-12,42
+stratified,XGBoost,9,f1_macro,0.9949009027885436,validation,B11-12,42
+stratified,XGBoost,10,f1_macro,0.9896900732589952,validation,B11-12,42
+stratified,XGBoost,11,f1_macro,0.9895158276400784,validation,B11-12,42
+stratified,XGBoost,12,f1_macro,0.9945176023280444,validation,B11-12,42
+stratified,XGBoost,13,f1_macro,0.984652468556822,validation,B11-12,42
+stratified,XGBoost,14,f1_macro,0.99190758805333,validation,B11-12,42
+stratified,XGBoost,15,f1_macro,0.994245315500602,validation,B11-12,42
+stratified,XGBoost,16,f1_macro,0.9918653585781132,validation,B11-12,42
+stratified,XGBoost,17,f1_macro,0.9860800845378584,validation,B11-12,42
+stratified,XGBoost,18,f1_macro,0.992037599597614,validation,B11-12,42
+stratified,XGBoost,19,f1_macro,0.9908341375671008,validation,B11-12,42
+stratified,XGBoost,20,f1_macro,0.9909672677090468,validation,B11-12,42
+stratified,XGBoost,21,f1_macro,0.9924346890774256,validation,B11-12,42
+stratified,XGBoost,22,f1_macro,0.9963985419328342,validation,B11-12,42
+stratified,XGBoost,23,f1_macro,0.9823821216526538,validation,B11-12,42
+stratified,XGBoost,24,f1_macro,0.9964253053525104,validation,B11-12,42
+stratified,XGBoost,25,f1_macro,0.9949065348462158,validation,B11-12,42
+stratified,XGBoost,26,f1_macro,0.9868965302573696,validation,B11-12,42
+stratified,XGBoost,27,f1_macro,0.980937157388368,validation,B11-12,42
+stratified,XGBoost,28,f1_macro,0.9967725052523893,validation,B11-12,42
+stratified,XGBoost,29,f1_macro,0.9964252595703088,validation,B11-12,42
+temporal,XGBoost,0,f1_macro,0.9905360788464762,validation,B11-12,42
+temporal,XGBoost,1,f1_macro,0.9963279474212816,validation,B11-12,42
+temporal,XGBoost,2,f1_macro,0.98836683296094,validation,B11-12,42
+temporal,XGBoost,3,f1_macro,0.9879446294251628,validation,B11-12,42
+temporal,XGBoost,4,f1_macro,0.9924956724272808,validation,B11-12,42
+spatial_sensor,XGBoost,0,f1_macro,0.9948058350817224,validation,B11-12,42
+spatial_sensor,XGBoost,1,f1_macro,0.9890476466240344,validation,B11-12,42
+spatial_sensor,XGBoost,2,f1_macro,0.9862295192137032,validation,B11-12,42
+spatial_sensor,XGBoost,3,f1_macro,0.9957028351061168,validation,B11-12,42
+spatial_sensor,XGBoost,4,f1_macro,0.9898773146447196,validation,B11-12,42
+spatial_zone,XGBoost,0,f1_macro,0.9903918855097986,validation,B11-12,42
+spatial_zone,XGBoost,1,f1_macro,0.9932923609957054,validation,B11-12,42
+spatial_zone,XGBoost,2,f1_macro,0.9907807866836714,validation,B11-12,42
+spatial_zone,XGBoost,3,f1_macro,0.9846605867644704,validation,B11-12,42
+spatial_zone,XGBoost,4,f1_macro,0.992111712056953,validation,B11-12,42
+stratified,Dummy,0,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,1,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,2,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,3,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,4,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,5,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,6,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,7,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,8,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,9,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,10,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,11,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,12,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,13,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,14,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,15,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,16,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,17,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,18,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,19,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,20,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,21,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,22,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,23,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,24,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,25,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,26,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,27,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,28,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Dummy,29,balanced_accuracy,0.2,validation,B11-12,42
+stratified,Gaussian NB,0,balanced_accuracy,0.8225311160709416,validation,B11-12,42
+stratified,Gaussian NB,1,balanced_accuracy,0.8153139850714348,validation,B11-12,42
+stratified,Gaussian NB,2,balanced_accuracy,0.8276618999828502,validation,B11-12,42
+stratified,Gaussian NB,3,balanced_accuracy,0.8359639949270761,validation,B11-12,42
+stratified,Gaussian NB,4,balanced_accuracy,0.8357292279366714,validation,B11-12,42
+stratified,Gaussian NB,5,balanced_accuracy,0.8211106643506604,validation,B11-12,42
+stratified,Gaussian NB,6,balanced_accuracy,0.8380516349134869,validation,B11-12,42
+stratified,Gaussian NB,7,balanced_accuracy,0.8191652287362448,validation,B11-12,42
+stratified,Gaussian NB,8,balanced_accuracy,0.8313871629058365,validation,B11-12,42
+stratified,Gaussian NB,9,balanced_accuracy,0.8335131913574332,validation,B11-12,42
+stratified,Gaussian NB,10,balanced_accuracy,0.8636084030582325,validation,B11-12,42
+stratified,Gaussian NB,11,balanced_accuracy,0.8186620283553981,validation,B11-12,42
+stratified,Gaussian NB,12,balanced_accuracy,0.8202285874397435,validation,B11-12,42
+stratified,Gaussian NB,13,balanced_accuracy,0.8021389339792252,validation,B11-12,42
+stratified,Gaussian NB,14,balanced_accuracy,0.8377202848136166,validation,B11-12,42
+stratified,Gaussian NB,15,balanced_accuracy,0.8224475126675734,validation,B11-12,42
+stratified,Gaussian NB,16,balanced_accuracy,0.8238528953140701,validation,B11-12,42
+stratified,Gaussian NB,17,balanced_accuracy,0.8266505488260666,validation,B11-12,42
+stratified,Gaussian NB,18,balanced_accuracy,0.8429152441184392,validation,B11-12,42
+stratified,Gaussian NB,19,balanced_accuracy,0.8177681720643786,validation,B11-12,42
+stratified,Gaussian NB,20,balanced_accuracy,0.8138034871840076,validation,B11-12,42
+stratified,Gaussian NB,21,balanced_accuracy,0.8419362547475332,validation,B11-12,42
+stratified,Gaussian NB,22,balanced_accuracy,0.8313382053511671,validation,B11-12,42
+stratified,Gaussian NB,23,balanced_accuracy,0.831535542789527,validation,B11-12,42
+stratified,Gaussian NB,24,balanced_accuracy,0.8331065156054702,validation,B11-12,42
+stratified,Gaussian NB,25,balanced_accuracy,0.8257706713507584,validation,B11-12,42
+stratified,Gaussian NB,26,balanced_accuracy,0.8018194242764013,validation,B11-12,42
+stratified,Gaussian NB,27,balanced_accuracy,0.832591158278803,validation,B11-12,42
+stratified,Gaussian NB,28,balanced_accuracy,0.8359154359243892,validation,B11-12,42
+stratified,Gaussian NB,29,balanced_accuracy,0.8296232501414433,validation,B11-12,42
+stratified,Bernoulli NB,0,balanced_accuracy,0.3369221559405281,validation,B11-12,42
+stratified,Bernoulli NB,1,balanced_accuracy,0.3365895933713863,validation,B11-12,42
+stratified,Bernoulli NB,2,balanced_accuracy,0.3223073295825785,validation,B11-12,42
+stratified,Bernoulli NB,3,balanced_accuracy,0.3338892766623763,validation,B11-12,42
+stratified,Bernoulli NB,4,balanced_accuracy,0.3286907940286253,validation,B11-12,42
+stratified,Bernoulli NB,5,balanced_accuracy,0.3404211144860672,validation,B11-12,42
+stratified,Bernoulli NB,6,balanced_accuracy,0.3415401766567409,validation,B11-12,42
+stratified,Bernoulli NB,7,balanced_accuracy,0.3174106970535255,validation,B11-12,42
+stratified,Bernoulli NB,8,balanced_accuracy,0.3136131928209867,validation,B11-12,42
+stratified,Bernoulli NB,9,balanced_accuracy,0.3516940700916635,validation,B11-12,42
+stratified,Bernoulli NB,10,balanced_accuracy,0.3465544586713934,validation,B11-12,42
+stratified,Bernoulli NB,11,balanced_accuracy,0.2988111609366083,validation,B11-12,42
+stratified,Bernoulli NB,12,balanced_accuracy,0.313968774382341,validation,B11-12,42
+stratified,Bernoulli NB,13,balanced_accuracy,0.3427439916707063,validation,B11-12,42
+stratified,Bernoulli NB,14,balanced_accuracy,0.2929836769048844,validation,B11-12,42
+stratified,Bernoulli NB,15,balanced_accuracy,0.3421224561459942,validation,B11-12,42
+stratified,Bernoulli NB,16,balanced_accuracy,0.3614594706577947,validation,B11-12,42
+stratified,Bernoulli NB,17,balanced_accuracy,0.3321411683883538,validation,B11-12,42
+stratified,Bernoulli NB,18,balanced_accuracy,0.3334327617991431,validation,B11-12,42
+stratified,Bernoulli NB,19,balanced_accuracy,0.3520400665817776,validation,B11-12,42
+stratified,Bernoulli NB,20,balanced_accuracy,0.3555418377982411,validation,B11-12,42
+stratified,Bernoulli NB,21,balanced_accuracy,0.3164957504502924,validation,B11-12,42
+stratified,Bernoulli NB,22,balanced_accuracy,0.3090420640461761,validation,B11-12,42
+stratified,Bernoulli NB,23,balanced_accuracy,0.3278204125260192,validation,B11-12,42
+stratified,Bernoulli NB,24,balanced_accuracy,0.3416488064603092,validation,B11-12,42
+stratified,Bernoulli NB,25,balanced_accuracy,0.3320401322359875,validation,B11-12,42
+stratified,Bernoulli NB,26,balanced_accuracy,0.3594610996740436,validation,B11-12,42
+stratified,Bernoulli NB,27,balanced_accuracy,0.3410662704029115,validation,B11-12,42
+stratified,Bernoulli NB,28,balanced_accuracy,0.3395610060622429,validation,B11-12,42
+stratified,Bernoulli NB,29,balanced_accuracy,0.3064109467287179,validation,B11-12,42
+temporal,Dummy,0,balanced_accuracy,0.2,validation,B11-12,42
+temporal,Dummy,1,balanced_accuracy,0.2,validation,B11-12,42
+temporal,Dummy,2,balanced_accuracy,0.2,validation,B11-12,42
+temporal,Dummy,3,balanced_accuracy,0.2,validation,B11-12,42
+temporal,Dummy,4,balanced_accuracy,0.2,validation,B11-12,42
+temporal,Gaussian NB,0,balanced_accuracy,0.8190206396486417,validation,B11-12,42
+temporal,Gaussian NB,1,balanced_accuracy,0.8193095338552162,validation,B11-12,42
+temporal,Gaussian NB,2,balanced_accuracy,0.8033429793946848,validation,B11-12,42
+temporal,Gaussian NB,3,balanced_accuracy,0.8181901594614807,validation,B11-12,42
+temporal,Gaussian NB,4,balanced_accuracy,0.8400675844385729,validation,B11-12,42
+temporal,Bernoulli NB,0,balanced_accuracy,0.2101475377677213,validation,B11-12,42
+temporal,Bernoulli NB,1,balanced_accuracy,0.267941196598035,validation,B11-12,42
+temporal,Bernoulli NB,2,balanced_accuracy,0.2750602603670642,validation,B11-12,42
+temporal,Bernoulli NB,3,balanced_accuracy,0.2825538976717417,validation,B11-12,42
+temporal,Bernoulli NB,4,balanced_accuracy,0.3377628439802166,validation,B11-12,42
+spatial_sensor,Dummy,0,balanced_accuracy,0.2,validation,B11-12,42
+spatial_sensor,Dummy,1,balanced_accuracy,0.2,validation,B11-12,42
+spatial_sensor,Dummy,2,balanced_accuracy,0.2,validation,B11-12,42
+spatial_sensor,Dummy,3,balanced_accuracy,0.2,validation,B11-12,42
+spatial_sensor,Dummy,4,balanced_accuracy,0.2,validation,B11-12,42
+spatial_sensor,Gaussian NB,0,balanced_accuracy,0.8324469571216321,validation,B11-12,42
+spatial_sensor,Gaussian NB,1,balanced_accuracy,0.8252387835892812,validation,B11-12,42
+spatial_sensor,Gaussian NB,2,balanced_accuracy,0.8231340124860566,validation,B11-12,42
+spatial_sensor,Gaussian NB,3,balanced_accuracy,0.81652685941574,validation,B11-12,42
+spatial_sensor,Gaussian NB,4,balanced_accuracy,0.8393302351805806,validation,B11-12,42
+spatial_sensor,Bernoulli NB,0,balanced_accuracy,0.3153260893283971,validation,B11-12,42
+spatial_sensor,Bernoulli NB,1,balanced_accuracy,0.3103209360207176,validation,B11-12,42
+spatial_sensor,Bernoulli NB,2,balanced_accuracy,0.3210027693757847,validation,B11-12,42
+spatial_sensor,Bernoulli NB,3,balanced_accuracy,0.3276390722381713,validation,B11-12,42
+spatial_sensor,Bernoulli NB,4,balanced_accuracy,0.3175180275183047,validation,B11-12,42
+spatial_zone,Dummy,0,balanced_accuracy,0.2,validation,B11-12,42
+spatial_zone,Dummy,1,balanced_accuracy,0.2,validation,B11-12,42
+spatial_zone,Dummy,2,balanced_accuracy,0.2,validation,B11-12,42
+spatial_zone,Dummy,3,balanced_accuracy,0.2,validation,B11-12,42
+spatial_zone,Dummy,4,balanced_accuracy,0.2,validation,B11-12,42
+spatial_zone,Gaussian NB,0,balanced_accuracy,0.8290726052569607,validation,B11-12,42
+spatial_zone,Gaussian NB,1,balanced_accuracy,0.8469972467573303,validation,B11-12,42
+spatial_zone,Gaussian NB,2,balanced_accuracy,0.8157787644034465,validation,B11-12,42
+spatial_zone,Gaussian NB,3,balanced_accuracy,0.8193798458362906,validation,B11-12,42
+spatial_zone,Gaussian NB,4,balanced_accuracy,0.8261585799043308,validation,B11-12,42
+spatial_zone,Bernoulli NB,0,balanced_accuracy,0.3142682145776576,validation,B11-12,42
+spatial_zone,Bernoulli NB,1,balanced_accuracy,0.3290391670625119,validation,B11-12,42
+spatial_zone,Bernoulli NB,2,balanced_accuracy,0.3245447526651166,validation,B11-12,42
+spatial_zone,Bernoulli NB,3,balanced_accuracy,0.3090004056021936,validation,B11-12,42
+spatial_zone,Bernoulli NB,4,balanced_accuracy,0.3124751055877476,validation,B11-12,42
+stratified,XGBoost,0,balanced_accuracy,0.9904796295114062,validation,B11-12,42
+stratified,XGBoost,1,balanced_accuracy,0.9936541855348742,validation,B11-12,42
+stratified,XGBoost,2,balanced_accuracy,0.9796586304969864,validation,B11-12,42
+stratified,XGBoost,3,balanced_accuracy,0.9984712092340716,validation,B11-12,42
+stratified,XGBoost,4,balanced_accuracy,0.993133939676617,validation,B11-12,42
+stratified,XGBoost,5,balanced_accuracy,0.9931604944795728,validation,B11-12,42
+stratified,XGBoost,6,balanced_accuracy,0.9909566698527068,validation,B11-12,42
+stratified,XGBoost,7,balanced_accuracy,0.9962056137110016,validation,B11-12,42
+stratified,XGBoost,8,balanced_accuracy,0.9829539584140512,validation,B11-12,42
+stratified,XGBoost,9,balanced_accuracy,0.997362183988764,validation,B11-12,42
+stratified,XGBoost,10,balanced_accuracy,0.9917025235498552,validation,B11-12,42
+stratified,XGBoost,11,balanced_accuracy,0.9855842483827034,validation,B11-12,42
+stratified,XGBoost,12,balanced_accuracy,0.997752808988764,validation,B11-12,42
+stratified,XGBoost,13,balanced_accuracy,0.9794408222036104,validation,B11-12,42
+stratified,XGBoost,14,balanced_accuracy,0.9943254497984216,validation,B11-12,42
+stratified,XGBoost,15,balanced_accuracy,0.9919665546191456,validation,B11-12,42
+stratified,XGBoost,16,balanced_accuracy,0.990953671451854,validation,B11-12,42
+stratified,XGBoost,17,balanced_accuracy,0.9871357287607528,validation,B11-12,42
+stratified,XGBoost,18,balanced_accuracy,0.9904416690882089,validation,B11-12,42
+stratified,XGBoost,19,balanced_accuracy,0.9890288506554306,validation,B11-12,42
+stratified,XGBoost,20,balanced_accuracy,0.99391093164794,validation,B11-12,42
+stratified,XGBoost,21,balanced_accuracy,0.989820421277128,validation,B11-12,42
+stratified,XGBoost,22,balanced_accuracy,0.998148567557346,validation,B11-12,42
+stratified,XGBoost,23,balanced_accuracy,0.9774302156090522,validation,B11-12,42
+stratified,XGBoost,24,balanced_accuracy,0.9977931769722816,validation,B11-12,42
+stratified,XGBoost,25,balanced_accuracy,0.9973705690298508,validation,B11-12,42
+stratified,XGBoost,26,balanced_accuracy,0.9870352746734308,validation,B11-12,42
+stratified,XGBoost,27,balanced_accuracy,0.975775620818322,validation,B11-12,42
+stratified,XGBoost,28,balanced_accuracy,0.9977206226591762,validation,B11-12,42
+stratified,XGBoost,29,balanced_accuracy,0.998469686329588,validation,B11-12,42
+temporal,XGBoost,0,balanced_accuracy,0.9872010104755448,validation,B11-12,42
+temporal,XGBoost,1,balanced_accuracy,0.995916600889704,validation,B11-12,42
+temporal,XGBoost,2,balanced_accuracy,0.9929520315285248,validation,B11-12,42
+temporal,XGBoost,3,balanced_accuracy,0.9864369841649406,validation,B11-12,42
+temporal,XGBoost,4,balanced_accuracy,0.9916000791075672,validation,B11-12,42
+spatial_sensor,XGBoost,0,balanced_accuracy,0.993922672351566,validation,B11-12,42
+spatial_sensor,XGBoost,1,balanced_accuracy,0.9898341865079114,validation,B11-12,42
+spatial_sensor,XGBoost,2,balanced_accuracy,0.9888204907521836,validation,B11-12,42
+spatial_sensor,XGBoost,3,balanced_accuracy,0.9965520764406616,validation,B11-12,42
+spatial_sensor,XGBoost,4,balanced_accuracy,0.9870886909335232,validation,B11-12,42
+spatial_zone,XGBoost,0,balanced_accuracy,0.9901746606206744,validation,B11-12,42
+spatial_zone,XGBoost,1,balanced_accuracy,0.9945407996872244,validation,B11-12,42
+spatial_zone,XGBoost,2,balanced_accuracy,0.98982858120537,validation,B11-12,42
+spatial_zone,XGBoost,3,balanced_accuracy,0.9842467424672992,validation,B11-12,42
+spatial_zone,XGBoost,4,balanced_accuracy,0.9900883632014276,validation,B11-12,42
+temporal_holdout,Dummy,-1,Accuracy,0.41533333333333333,test,B11-12,42
+temporal_holdout,Gaussian NB,-1,Accuracy,0.822,test,B11-12,42
+temporal_holdout,Bernoulli NB,-1,Accuracy,0.44533333333333336,test,B11-12,42
+temporal_holdout,XGBoost,-1,Accuracy,0.9936666666666667,test,B11-12,42
+temporal_holdout,Dummy,-1,Balanced Accuracy,0.2,test,B11-12,42
+temporal_holdout,Gaussian NB,-1,Balanced Accuracy,0.8237368530551794,test,B11-12,42
+temporal_holdout,Bernoulli NB,-1,Balanced Accuracy,0.3456998727090421,test,B11-12,42
+temporal_holdout,XGBoost,-1,Balanced Accuracy,0.9912611865489162,test,B11-12,42
+temporal_holdout,Dummy,-1,Macro F1,0.1173810645313236,test,B11-12,42
+temporal_holdout,Gaussian NB,-1,Macro F1,0.7776412633698477,test,B11-12,42
+temporal_holdout,Bernoulli NB,-1,Macro F1,0.33290720207639046,test,B11-12,42
+temporal_holdout,XGBoost,-1,Macro F1,0.9923483374848427,test,B11-12,42

@@ -1,0 +1,5 @@
+column_or_rule,action,reason
+"irrigation_status, irrigation_amount_l, water_flow_rate_l_min",removed,target leakage risk
+"sensor_node_id, field_zone, latitude, longitude",moved to metadata,audit and grouping only
+row_id,created,permanent identifier
+all rows,kept,no missing or duplicated values

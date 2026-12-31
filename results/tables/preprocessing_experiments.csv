@@ -1,0 +1,7 @@
+experiment,f1_macro
+C1 basic,0.5257266381429947
+C2 mean imputation,0.5257266381429947
+C3 no scaling,0.1903583537435895
+C3 robust scaling,0.4641865777175596
+C4 clipping,0.524957064822375
+C5 temporal features,0.4918930245438944

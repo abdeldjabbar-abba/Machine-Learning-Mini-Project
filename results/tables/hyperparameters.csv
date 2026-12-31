@@ -1,0 +1,3 @@
+model,params,cv_macro_f1
+GaussianNB,"{'model__var_smoothing': np.float64(1e-06), 'select__k': 3}",0.7778843822361011
+BernoulliNB,{'model__alpha': np.float64(316.2277660168379)},0.3233319384750285
